@@ -52,9 +52,15 @@ I am currently exploring the intersection of **Artificial Intelligence**, **Mach
 <h2 align="center">📊 GitHub Stats</h2>
 
 <p align="center">
+<<<<<<< HEAD
   <img height="175" src="https://github-stats-extended.vercel.app/api?username=Smritibasnet09&show_icons=true&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5" alt="GitHub Stats"/>
   &nbsp;
   <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Smritibasnet09&layout=compact&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&text_color=c0caf5" alt="Top Languages"/>
+=======
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Smritibasnet09&show_icons=true&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5" alt="GitHub Stats"/>
+  &nbsp;
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Smritibasnet09&layout=compact&hide_border=true&bg_color=1a1b27&title_color=7aa2f7&text_color=c0caf5" alt="Top Languages"/>
+>>>>>>> b306182c565b8d2eb22c1b997df961ac9773fa1e
 </p>
 
 <p align="center">
