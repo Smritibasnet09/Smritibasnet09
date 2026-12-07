@@ -80,3 +80,5 @@ I am currently exploring the intersection of **Artificial Intelligence**, **Mach
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=120&section=footer&text=Learning.%20Building.%20Improving.&fontSize=18&fontColor=ffffff&fontAlign=50&fontAlignY=70" width="100%" alt="Footer"/>
 </p>
+
+Hello World
