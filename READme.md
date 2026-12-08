@@ -58,7 +58,7 @@ I am currently exploring the intersection of **Artificial Intelligence**, **Mach
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Smritibasnet09&hide_border=true&background=1a1b27&ring=7aa2f7&fire=bb9af7&currStreakNum=c0caf5&sideNums=c0caf5&currStreakLabel=7aa2f7&sideLabels=7aa2f7&dates=9aa5ce&v=2" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com?user=Smritibasnet09&hide_border=true&background=1a1b27&ring=7aa2f7&fire=bb9af7&currStreakNum=c0caf5&sideNums=c0caf5&currStreakLabel=7aa2f7&sideLabels=7aa2f7&dates=9aa5ce&date_format=j%20M&v=6" alt="GitHub Streak"/>
 </p>
 
 <br/>
